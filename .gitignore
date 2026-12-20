@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+# project outputs if you build films inside a clone
+fonts/
+audio/
+stills/
+out/

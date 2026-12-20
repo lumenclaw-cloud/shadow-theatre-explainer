@@ -1,0 +1,25 @@
+{
+  "name": "shadow-theatre-explainer",
+  "version": "1.0.0",
+  "description": "Make 3-minute vertical (9:16) shadow-theatre animated explainer films about an idea, a thinker or a book: researched Chinese script, deterministic canvas animation (Playwright + ffmpeg), an original theme-and-variations score (MIDI → FluidSynth) and Chinese captions clear of short-video overlays.",
+  "author": {
+    "name": "lumenclaw-cloud",
+    "url": "https://github.com/lumenclaw-cloud"
+  },
+  "homepage": "https://github.com/lumenclaw-cloud/shadow-theatre-explainer",
+  "repository": "https://github.com/lumenclaw-cloud/shadow-theatre-explainer",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "video",
+    "animation",
+    "explainer",
+    "shadow-theatre",
+    "silhouette",
+    "short-video",
+    "douyin",
+    "tiktok",
+    "music",
+    "科普"
+  ]
+}

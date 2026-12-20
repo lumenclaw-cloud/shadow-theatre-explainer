@@ -1,0 +1,23 @@
+{
+  "name": "shadow-theatre",
+  "owner": {
+    "name": "lumenclaw-cloud",
+    "url": "https://github.com/lumenclaw-cloud"
+  },
+  "metadata": {
+    "description": "Shadow-theatre explainer films: a Claude skill for short animated science/humanities videos."
+  },
+  "plugins": [
+    {
+      "name": "shadow-theatre-explainer",
+      "source": "./",
+      "description": "Make 3-minute vertical (9:16) shadow-theatre animated explainer films with an original score and Chinese captions.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": {
+        "name": "lumenclaw-cloud"
+      },
+      "homepage": "https://github.com/lumenclaw-cloud/shadow-theatre-explainer"
+    }
+  ]
+}
